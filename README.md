@@ -18,6 +18,7 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Mecha | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/mecha.jpg |
 | Most Popular | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/most-popular.jpg |
 | Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/movies.jpg |
+| Mystery | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/mystery.jpg |
 | Plan To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/plan-to-watch.jpg |
 | Psychological | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/psychological.jpg |
 | Romance | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/romance.jpg |
@@ -42,6 +43,7 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Mecha | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/mecha.jpg |
 | Most Popular | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/most-popular.jpg |
 | Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/movies.jpg |
+| Mystery | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/mystery.jpg |
 | Plan To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/plan-to-watch.jpg |
 | Psychological | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/psychological.jpg |
 | Romance | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/romance.jpg |
