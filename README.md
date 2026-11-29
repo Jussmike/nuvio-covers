@@ -20,6 +20,7 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/movies.jpg |
 | Mystery | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/mystery.jpg |
 | Plan To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/plan-to-watch.jpg |
+| For Me | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/for-me.jpg |
 | Psychological | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/psychological.jpg |
 | Romance | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/romance.jpg |
 | Slice Of Life | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/slice-of-life.jpg |
