@@ -27,31 +27,6 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | This Season | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/this-season.jpg |
 | Top Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/poster-wall/top-anime.jpg |
 
-## Anime — Stacked
-
-| Folder | Link |
-|---|---|
-| Action | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/action.jpg |
-| Adventure | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/adventure.jpg |
-| Airing Now | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/airing-now.jpg |
-| Comedy | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/comedy.jpg |
-| Completed | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/completed.jpg |
-| Currently Watching | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/currently-watching.jpg |
-| Fantasy | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/fantasy.jpg |
-| Horror | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/horror.jpg |
-| Isekai | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/isekai.jpg |
-| Mecha | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/mecha.jpg |
-| Most Popular | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/most-popular.jpg |
-| Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/movies.jpg |
-| Mystery | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/mystery.jpg |
-| Plan To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/plan-to-watch.jpg |
-| Psychological | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/psychological.jpg |
-| Romance | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/romance.jpg |
-| Slice Of Life | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/slice-of-life.jpg |
-| Sports | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/sports.jpg |
-| This Season | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/this-season.jpg |
-| Top Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/anime/stacked/top-anime.jpg |
-
 ## Category Tiles — Label Left
 
 | Folder | Link |
