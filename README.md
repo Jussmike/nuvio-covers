@@ -79,3 +79,11 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Classic Sitcoms Mockumentary Land | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/classic-sitcoms-mockumentary-land.jpg |
 | Modern Sitcoms Mockumentary Land | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms-mockumentary-land.jpg |
 | Throwback Sitcoms Mockumentary Land | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms-mockumentary-land.jpg |
+
+## Sitcoms — Styled (live)
+
+| Tile | Link |
+|---|---|
+| Classic Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/classic-sitcoms.jpg |
+| Throwback Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms.jpg |
+| Modern Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms.jpg |
