@@ -123,3 +123,11 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Horror | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/horror.jpg |
 | Rom-Coms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/rom-coms.jpg |
 | Sci-Fi | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/scifi.jpg |
+
+## TV Shows Collection — Sitcom Collages
+
+| Tile | Link |
+|---|---|
+| 2000s Sitcoms (Cutout Collage) | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/2000s-sitcoms-cutout.jpg |
+| 2000s Sitcoms (Y2K Wallpaper) | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/2000s-sitcoms-y2k.jpg |
+| Throwback Sitcoms (Collage) | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms-collage.jpg |
