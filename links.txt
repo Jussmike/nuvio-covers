@@ -65,12 +65,12 @@ Classic Sitcoms Mockumentary Land: https://raw.githubusercontent.com/Jussmike/nu
 Modern Sitcoms Mockumentary Land: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms-mockumentary-land.jpg
 Throwback Sitcoms Mockumentary Land: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms-mockumentary-land.jpg
 
-== Sitcoms — Styled (live) ==
+== TV Shows Collection — Sitcoms ==
 Classic Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/classic-sitcoms.jpg
 Throwback Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms.jpg
 Modern Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms.jpg
 
-== TV Genres ==
+== TV Shows Collection — Dramas ==
 Medical Dramas: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/medical-dramas.jpg
 Police Dramas: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/police-dramas.jpg
 Crime Dramas: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/crime-dramas.jpg
