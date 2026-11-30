@@ -87,3 +87,10 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Classic Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/classic-sitcoms.jpg |
 | Throwback Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms.jpg |
 | Modern Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms.jpg |
+
+## TV Genres
+
+| Tile | Link |
+|---|---|
+| Medical Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/medical-dramas.jpg |
+| Police Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/police-dramas.jpg |
