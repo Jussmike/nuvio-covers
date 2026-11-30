@@ -66,6 +66,7 @@ Modern Sitcoms Mockumentary Land: https://raw.githubusercontent.com/Jussmike/nuv
 Throwback Sitcoms Mockumentary Land: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms-mockumentary-land.jpg
 
 == TV Shows Collection — Sitcoms ==
+2000s Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/2000s-sitcoms.jpg
 Classic Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/classic-sitcoms.jpg
 Throwback Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms.jpg
 Modern Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms.jpg

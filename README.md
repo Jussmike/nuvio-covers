@@ -85,6 +85,7 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 
 | Tile | Link |
 |---|---|
+| 2000s Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/2000s-sitcoms.jpg |
 | Classic Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/classic-sitcoms.jpg |
 | Throwback Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms.jpg |
 | Modern Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms.jpg |
