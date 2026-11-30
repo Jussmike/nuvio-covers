@@ -86,7 +86,7 @@ Shows To Watch: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/cat
 Movies To Watch: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-movies.jpg
 Anime To Watch: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-anime.jpg
 
-== Movie Collections ==
+== Movies Collection ==
 1980s Classics: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/1980s-classics.jpg
 2000s Comedies: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/2000s-comedies.jpg
 Black Cinema: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/black-cinema.jpg

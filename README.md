@@ -111,7 +111,7 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Movies To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-movies.jpg |
 | Anime To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-anime.jpg |
 
-## Movie Collections
+## Movies Collection
 
 | Tile | Link |
 |---|---|
