@@ -72,6 +72,7 @@ Throwback Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/
 Streaming Sitcoms: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms.jpg
 
 == TV Shows Collection — Dramas ==
+Adult Animation: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/adult-animation.jpg
 Medical Dramas: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/medical-dramas.jpg
 Police Dramas: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/police-dramas.jpg
 Crime Dramas: https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/crime-dramas.jpg
