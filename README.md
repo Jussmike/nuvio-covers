@@ -119,9 +119,14 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 |---|---|
 | 1980s Classics | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/1980s-classics.jpg |
 | 2000s Comedies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/2000s-comedies.jpg |
+| Action | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/action.jpg |
 | Black Cinema | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/black-cinema.jpg |
 | Black Love | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/black-love.jpg |
+| Film Noir | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/film-noir.jpg |
+| Heist | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/heist.jpg |
 | Hood Classics | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/hood-classics.jpg |
 | Horror | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/horror.jpg |
+| Martial Arts | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/martial-arts.jpg |
+| Psychological Thriller | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/psych-thriller.jpg |
 | Rom-Coms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/rom-coms.jpg |
 | Sci-Fi | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/scifi.jpg |
