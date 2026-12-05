@@ -99,22 +99,27 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Police Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/police-dramas.jpg |
 | Crime Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/crime-dramas.jpg |
 
-## Category — App Style
+## Discovery Collection
 
 | Tile | Link |
 |---|---|
-| Latest Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/latest-shows.jpg |
-| Latest Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/latest-movies.jpg |
 | Latest Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/latest-anime.jpg |
-| Top Rated Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-shows.jpg |
-| Top Rated Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-movies.jpg |
+| Latest Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/latest-movies.jpg |
+| Latest Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/latest-shows.jpg |
 | Top Rated Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-anime.jpg |
-| Trending Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-shows.jpg |
-| Trending Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-movies.jpg |
+| Top Rated Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-movies.jpg |
+| Top Rated Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-shows.jpg |
 | Trending Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-anime.jpg |
-| Shows To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-shows.jpg |
-| Movies To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-movies.jpg |
+| Trending Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-movies.jpg |
+| Trending Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-shows.jpg |
+
+## My Lists — To Watch
+
+| Tile | Link |
+|---|---|
 | Anime To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-anime.jpg |
+| Movies To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-movies.jpg |
+| Shows To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-shows.jpg |
 
 ## Movies Collection
 
