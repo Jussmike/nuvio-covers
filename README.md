@@ -35,6 +35,9 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 |---|---|
 | Anime To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/anime-to-watch.jpg |
 | Latest Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/latest-anime.jpg |
+| Top Rated Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-shows.jpg |
+| Top Rated Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-movies.jpg |
+| Top Rated Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-anime.jpg |
 | Latest Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/latest-movies.jpg |
 | Latest Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/latest-shows.jpg |
 | Movies To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/movies-to-watch.jpg |
@@ -49,6 +52,9 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 |---|---|
 | Anime To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/anime-to-watch.jpg |
 | Latest Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/latest-anime.jpg |
+| Top Rated Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-shows.jpg |
+| Top Rated Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-movies.jpg |
+| Top Rated Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-anime.jpg |
 | Latest Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/latest-movies.jpg |
 | Latest Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/latest-shows.jpg |
 | Movies To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/movies-to-watch.jpg |
@@ -106,6 +112,9 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Latest Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/latest-shows.jpg |
 | Latest Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/latest-movies.jpg |
 | Latest Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/latest-anime.jpg |
+| Top Rated Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-shows.jpg |
+| Top Rated Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-movies.jpg |
+| Top Rated Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/top-rated-anime.jpg |
 | Trending Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-shows.jpg |
 | Trending Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-movies.jpg |
 | Trending Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-anime.jpg |
