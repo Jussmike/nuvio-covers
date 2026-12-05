@@ -81,23 +81,23 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Modern Sitcoms Mockumentary Land | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms-mockumentary-land.jpg |
 | Throwback Sitcoms Mockumentary Land | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms-mockumentary-land.jpg |
 
-## TV Shows Collection — Sitcoms
+## Sitcoms Collection
 
 | Tile | Link |
 |---|---|
-| Millennium Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/millennium-sitcoms.jpg |
 | Classic Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/classic-sitcoms.jpg |
-| Throwback Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms.jpg |
+| Millennium Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/millennium-sitcoms.jpg |
 | Streaming Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/modern-sitcoms.jpg |
+| Throwback Sitcoms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/sitcoms/throwback-sitcoms.jpg |
 
-## TV Shows Collection — Dramas
+## TV Shows Collection
 
 | Tile | Link |
 |---|---|
 | Adult Animation | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/adult-animation.jpg |
+| Crime Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/crime-dramas.jpg |
 | Medical Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/medical-dramas.jpg |
 | Police Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/police-dramas.jpg |
-| Crime Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/crime-dramas.jpg |
 
 ## Discovery Collection
 
