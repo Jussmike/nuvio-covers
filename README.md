@@ -123,6 +123,7 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Black Cinema | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/black-cinema.jpg |
 | Black Love | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/black-love.jpg |
 | Film Noir | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/film-noir.jpg |
+| Gangster | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/gangster.jpg |
 | Heist | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/heist.jpg |
 | Hood Classics | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/hood-classics.jpg |
 | Horror | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/horror.jpg |
