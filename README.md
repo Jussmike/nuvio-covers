@@ -129,6 +129,8 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | 1980s Classics | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/1980s-classics.jpg |
 | 2000s Comedies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/2000s-comedies.jpg |
 | Action | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/action.jpg |
+| Best of the 1960s | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/best-of-1960s.jpg |
+| Best of the 1970s | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/best-of-1970s.jpg |
 | Best of the 1980s | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/best-of-1980s.jpg |
 | Best of the 1990s | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/best-of-1990s.jpg |
 | Best of the 2000s | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/best-of-2000s.jpg |
