@@ -96,6 +96,7 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 |---|---|
 | Adult Animation | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/adult-animation.jpg |
 | Crime Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/crime-dramas.jpg |
+| Food | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/food.jpg |
 | Medical Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/medical-dramas.jpg |
 | Police Dramas | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/tv/police-dramas.jpg |
 
