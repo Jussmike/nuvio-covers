@@ -33,12 +33,12 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 
 | Folder | Link |
 |---|---|
-| Anime To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/anime-to-watch.jpg |
+| Anime Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/anime-to-watch.jpg |
 | Latest Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/latest-anime.jpg |
 | Latest Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/latest-movies.jpg |
 | Latest Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/latest-shows.jpg |
-| Movies To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/movies-to-watch.jpg |
-| Shows To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/shows-to-watch.jpg |
+| Movies Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/movies-to-watch.jpg |
+| Shows Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/shows-to-watch.jpg |
 | Trending Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/trending-anime.jpg |
 | Trending Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/trending-movies.jpg |
 | Trending Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/left-label/trending-shows.jpg |
@@ -47,12 +47,12 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 
 | Folder | Link |
 |---|---|
-| Anime To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/anime-to-watch.jpg |
+| Anime Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/anime-to-watch.jpg |
 | Latest Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/latest-anime.jpg |
 | Latest Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/latest-movies.jpg |
 | Latest Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/latest-shows.jpg |
-| Movies To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/movies-to-watch.jpg |
-| Shows To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/shows-to-watch.jpg |
+| Movies Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/movies-to-watch.jpg |
+| Shows Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/shows-to-watch.jpg |
 | Trending Anime | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/trending-anime.jpg |
 | Trending Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/trending-movies.jpg |
 | Trending Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/right-label/trending-shows.jpg |
@@ -115,13 +115,13 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Trending Movies | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-movies.jpg |
 | Trending Shows | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/trending-shows.jpg |
 
-## My Lists — To Watch
+## My Lists — Watch Next
 
 | Tile | Link |
 |---|---|
-| Anime To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-anime.jpg |
-| Movies To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-movies.jpg |
-| Shows To Watch | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-shows.jpg |
+| Anime Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-anime.jpg |
+| Movies Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-movies.jpg |
+| Shows Watch Next | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/category/app-style/to-watch-shows.jpg |
 
 ## Movies Collection
 
