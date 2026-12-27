@@ -149,3 +149,4 @@ Direct image links for Nuvio / Xperience folder covers (1920×1080).
 | Psychological Thriller | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/psych-thriller.jpg |
 | Rom-Coms | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/rom-coms.jpg |
 | Sci-Fi | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/scifi.jpg |
+| Zombie | https://raw.githubusercontent.com/Jussmike/nuvio-covers/main/movies/zombie.jpg |
